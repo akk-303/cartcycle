@@ -1,0 +1,13 @@
+{
+  "name": "CartCycle — Grocery Planner",
+  "short_name": "CartCycle",
+  "description": "Plan monthly groceries and weekly vegetables with budgets, pantry and waste tracking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#05100b",
+  "theme_color": "#052e16",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
